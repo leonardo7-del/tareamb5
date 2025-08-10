@@ -24,3 +24,5 @@ Hola, soy un desarrollador con pasión por la tecnología y la creación de solu
 
 ## Experiencia previa
 He trabajado en proyectos colaborativos donde aplicamos control de versiones con Git, dividiendo tareas y fusionando cambios. Además, he desarrollado múltiples interfaces y sitios web como parte de mi aprendizaje y crecimiento profesional.
+## telefono
+5325342524
